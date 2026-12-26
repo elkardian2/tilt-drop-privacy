@@ -7,6 +7,7 @@ https://elkardian2.github.io/tilt-drop-privacy/
 # 젤리 블록 개인정보처리방침
 
 https://elkardian2.github.io/tilt-drop-privacy/jelly-blocks/ (데이터 삭제: jelly-blocks/delete.html, 약관: jelly-blocks/terms.html)
+게임 소개 홈페이지 (OAuth 브랜드 인증의 '애플리케이션 홈페이지'): https://kchaebol.com/tilt-drop-privacy/jelly-blocks/home/
 
 원본은 jelly-blocks 저장소의 docs/privacy/ 에서 관리합니다.
 

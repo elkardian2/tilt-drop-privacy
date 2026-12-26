@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>젤리 블록: 귀여운 블록 퍼즐 (Jelly Blocks: Cute Block Puzzle)</title>
+<meta name="description" content="젤리 블록: 8×8 판에 조각을 끼워 줄을 채우면 젤리들이 팡! 시간 제한 없는 편안한 블록 퍼즐. Google Play에서 무료로.">
+<!-- 젤리 블록 앱 홈페이지. Google Cloud OAuth 동의 화면(브랜딩)의 '애플리케이션 홈페이지'로 쓴다.
+     원본은 이 저장소(tilt-drop-privacy)의 jelly-blocks/home/. 그림은 jelly-blocks 저장소 store/ 에서 줄여 넣음 -->
+<style>
+:root { --bg: #fff6f1; --ink: #5a2f22; --ink2: #8a6355; --line: #f3d6c9; --main: #2cc78a; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.7 system-ui, -apple-system, "Noto Sans KR", sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 32px max(18px, env(safe-area-inset-left, 0px)) 64px; }
+header { display: flex; gap: 18px; align-items: center; }
+header img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 18px rgb(90 47 34 / .18); }
+h1 { font-size: 26px; line-height: 1.3; margin: 0; }
+h1 small { display: block; font-size: 15px; font-weight: 500; color: var(--ink2); }
+h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 16px; border-top: 1px solid var(--line); }
+p, li { color: var(--ink2); }
+strong { color: var(--ink); }
+a { color: #c2513a; }
+.lang { display: flex; gap: 8px; margin: 18px 0 0; flex-wrap: wrap; }
+.lang a { font-size: 13px; padding: 4px 12px; border-radius: 999px; background: var(--line); color: var(--ink); text-decoration: none; }
+.play { display: inline-block; margin: 16px 0 4px; padding: 12px 26px; border-radius: 999px; background: var(--main); color: #fff; font-weight: 700; text-decoration: none; box-shadow: 0 4px 0 #1c8f62; }
+.shots { display: flex; gap: 12px; overflow-x: auto; padding: 8px 0; }
+.shots img { width: 180px; height: 320px; border-radius: 16px; box-shadow: 0 6px 16px rgb(90 47 34 / .15); flex: none; }
+.docs a { display: inline-block; margin: 0 14px 6px 0; }
+footer { margin-top: 40px; font-size: 13px; color: var(--ink2); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="img/icon.png" alt="젤리 블록 아이콘">
+  <h1>젤리 블록: 귀여운 블록 퍼즐<small>Jelly Blocks: Cute Block Puzzle · K-Chaebol</small></h1>
+</header>
+<div class="lang"><a href="#ko">한국어</a><a href="#en">English</a></div>
+
+<section id="ko">
+<p>젤리 블록은 8×8 판에 젤리 블록 조각을 끌어다 놓고, 가로줄이나 세로줄을 꽉 채우면 젤리들이 기쁜 표정으로 팡! 터지는 안드로이드 퍼즐 게임입니다.
+시간 제한도, 조각 돌리기도 없어서 처음 해도 바로 즐길 수 있어요.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.kchaebolheavyind.jellyblocks">Google Play에서 무료로 받기</a>
+<div class="shots"><img src="img/shot1.jpg" alt="게임 화면 1"><img src="img/shot2.jpg" alt="게임 화면 2"><img src="img/shot3.jpg" alt="게임 화면 3"></div>
+
+<h2>주요 기능</h2>
+<ul>
+  <li>조각을 놓아 줄을 채우면 지워지는 간단한 규칙, 놓을 자리와 지워질 줄을 미리 보여 주는 안내</li>
+  <li>연속으로 줄을 지우는 콤보, 판을 깨끗이 비우면 보너스</li>
+  <li>모험 모드, 매일 같은 판으로 겨루는 오늘의 도전, 미션과 출석 보상</li>
+  <li>별사탕으로 사는 배경·스킨 꾸미기</li>
+</ul>
+
+<h2>Google 계정으로 로그인 (Google Play 게임즈)</h2>
+<p>게임 안에서 <strong>Google Play 게임즈</strong>에 로그인하면 랭킹, 업적, 클라우드 저장을 쓸 수 있습니다. 로그인은 선택이며, 하지 않아도 게임을 모두 즐길 수 있습니다.
+로그인하면 Google Play 게임즈가 알려 주는 <strong>플레이어 이름(닉네임)과 플레이어 ID</strong>를 랭킹·업적 표시와 게임 진행 저장에만 씁니다.
+이메일 주소, 연락처 등 그 밖의 Google 계정 정보는 받지 않으며, 다른 곳에 팔거나 넘기지 않습니다.</p>
+
+<h2>문서</h2>
+<p class="docs"><a href="../">개인정보처리방침</a><a href="../terms.html">서비스 약관</a><a href="../delete.html">데이터 삭제 안내</a></p>
+<p>문의: <a href="mailto:elkardian2@gmail.com">elkardian2@gmail.com</a></p>
+</section>
+
+<section id="en">
+<h2>English</h2>
+<p><strong>Jelly Blocks: Cute Block Puzzle</strong> is an Android puzzle game. Drag jelly block pieces onto an 8×8 board and fill a row or a column to make the jellies pop.
+There is no timer and no rotating, so anyone can play right away.</p>
+<a class="play" href="https://play.google.com/store/apps/details?id=com.kchaebolheavyind.jellyblocks">Get it free on Google Play</a>
+<ul>
+  <li>Simple rules, with a preview of where a piece lands and which lines will clear</li>
+  <li>Combos for clearing lines in a row, and a bonus for clearing the whole board</li>
+  <li>Adventure mode, a Daily Challenge with the same board for everyone, missions and login rewards</li>
+  <li>Backgrounds and skins to unlock with candy</li>
+</ul>
+<p><strong>Sign in with Google (Google Play Games).</strong> Signing in to Google Play Games in the game is optional and unlocks leaderboards, achievements and cloud save.
+When you sign in, we only use the <strong>player name (nickname) and player ID</strong> provided by Google Play Games, to show rankings and achievements and to save your progress.
+We do not receive your email address, contacts or any other Google account data, and we never sell or share it.</p>
+<p class="docs"><a href="../#en">Privacy policy</a><a href="../terms.html">Terms of service</a><a href="../delete.html">Data deletion</a></p>
+<p>Contact: <a href="mailto:elkardian2@gmail.com">elkardian2@gmail.com</a></p>
+</section>
+
+<footer>© K-Chaebol (kchaebolheavyind)</footer>
+</main>
+</body>
+</html>
